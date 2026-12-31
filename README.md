@@ -23,6 +23,13 @@ I'm a first-year CS student in Brampton, Ontario, interested in **accelerated co
 
 ### 🔬 Currently Building
 
+#### 🥗 [Caloriely](https://github.com/Aarav0Maz/Caloriely)
+**Photograph your food. See the calories, and what they do to your body.**
+
+An Android app that sets a safe daily calorie target, checks meals against conditions such as Crohn's and IBS, and helps find food triggers. I'm publishing it one working piece a day.
+
+<a href="https://github.com/Aarav0Maz/Caloriely"><img src="https://raw.githubusercontent.com/Aarav0Maz/Caloriely/main/docs/images/daily-screens.png" alt="Caloriely screens" width="100%"></a>
+
 <table>
 <tr>
 <td width="50%" valign="top">
